@@ -1,0 +1,72 @@
+/* Modern Stopwatch Styles */
+body {
+  background: linear-gradient(135deg, #fdf6e3 0%, #e0f2fe 100%);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.layout {
+  background: #fff;
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(60, 72, 88, 0.18);
+  padding: 2rem 2.5rem;
+  max-width: 400px;
+  width: 100%;
+}
+.heading {
+  margin-bottom: 1.5rem;
+}
+.labels {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #0f172a;
+  background: #f1f5f9;
+  border-radius: 0.75rem;
+  padding: 0.5rem 1rem;
+  letter-spacing: 0.1em;
+}
+.dot {
+  color: #38bdf8;
+  margin: 0 0.1em;
+}
+.controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+.btn {
+  font-size: 1.1rem;
+  padding: 0.7rem 2.2rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 8px rgba(60, 72, 88, 0.06);
+}
+.btn.primary {
+  background: #38bdf8;
+  color: #fff;
+}
+.btn.primary:active, .btn.primary:focus {
+  background: #0ea5e9;
+}
+.btn.ghost {
+  background: #f1f5f9;
+  color: #64748b;
+}
+.btn.ghost:active, .btn.ghost:focus {
+  background: #e0e7ef;
+}

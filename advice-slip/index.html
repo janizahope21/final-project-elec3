@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advice Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>💡 Advice Generator</h1>
+    <p>Powered by Advice Slip API</p>
+    <button id="themeToggle" style="margin-top:12px;padding:8px 18px;border-radius:10px;border:none;font-weight:bold;cursor:pointer;background:#3498db;color:#fff;transition:0.2s;">Dark mode</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>✨ Random Advice</h2>
+      <p id="adviceText" class="advice">Click the button to get advice!</p>
+
+      <div class="buttons">
+        <button id="randomBtn">Get Random Advice</button>
+        <button id="saveBtn">⭐ Save</button>
+        <button id="copyBtn">📋 Copy</button>
+      </div>
+
+      <p id="statusMsg" class="status"></p>
+    </section>
+
+    <section class="card">
+      <h2>🔍 Search Advice</h2>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search keyword (e.g. life, work, love)" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="searchResults" class="results"></div>
+    </section>
+
+    <section class="card">
+      <h2>⭐ Favorites</h2>
+      <div id="favoritesList" class="favorites"></div>
+      <button id="clearFavorites" class="danger">Clear Favorites</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  </body>
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    let darkMode = localStorage.getItem('adviceDarkMode');
+    if (darkMode === null) darkMode = prefersDark ? 'true' : 'false';
+    document.body.classList.toggle('dark', darkMode === 'true');
+    themeToggle.textContent = darkMode === 'true' ? 'Light mode' : 'Dark mode';
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.body.classList.toggle('dark');
+      localStorage.setItem('adviceDarkMode', isDark ? 'true' : 'false');
+      themeToggle.textContent = isDark ? 'Light mode' : 'Dark mode';
+    });
+  </script>
+</body>
+</html>

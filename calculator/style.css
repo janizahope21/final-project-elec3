@@ -1,0 +1,107 @@
+/* Modern Calculator Styles */
+body {
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Calculator container */
+.layout {
+  background: #fff;
+  border-radius: 2rem;
+  box-shadow: 0 8px 32px rgba(60, 72, 88, 0.18);
+  padding: 2rem 2.5rem;
+  max-width: 350px;
+  width: 100%;
+}
+
+/* Header */
+.calc-header {
+  margin-bottom: 1rem;
+}
+
+/* Display */
+.expression {
+  font-size: 2rem;
+  color: #374151;
+  background: #f3f4f6;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  display: block;
+  min-height: 2.5rem;
+  text-align: right;
+}
+
+/* Keypad Grid */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+
+  /* ✅ Center keypad inside calculator */
+  justify-content: center;
+}
+
+/* Buttons */
+.key {
+  background: #f9fafb;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(60, 72, 88, 0.06);
+
+  /* ✅ Perfect Centering */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* ✅ Same Size Buttons */
+  height: 60px;
+  width: 60px;
+  padding: 0;
+}
+
+/* Button Active */
+.key:active, .key:focus {
+  background: #dbeafe;
+  outline: none;
+}
+
+/* Operator buttons */
+.key-operator {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+/* Ghost buttons */
+.key-ghost {
+  background: #f3f4f6;
+  color: #6b7280;
+}
+
+/* Accent button (=) */
+.key-accent {
+  background: #a7f3d0;
+  color: #047857;
+}
+
+/* Wide buttons (example: 0 or =) */
+.key-wide {
+  grid-column: span 2;
+  width: 100%;
+}
+
+/* Hint text */
+.hint {
+  color: #6b7280;
+  font-size: 0.95rem;
+  text-align: center;
+  margin-top: 0.5rem;
+}
